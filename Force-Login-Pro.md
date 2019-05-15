@@ -1,5 +1,3 @@
-## Description
-
 Keep your WordPress site secure by requiring all visitors to first login to your site. Simply turn it on and it works out of the box.
 
 ### Features
