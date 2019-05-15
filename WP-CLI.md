@@ -13,3 +13,6 @@ At this time there is no specific wp-cli support. But you may find the following
 
 # Delete **Force Login Pro**
 `wp plugin delete force-login-pro`
+
+# Verify the checksums of **Force Login Pro**
+`wp plugin verify-checksums force-login-pro`
